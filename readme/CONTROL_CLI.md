@@ -37,6 +37,7 @@ Bettbox [<scope>] <option> [<value>...] [--json]
 | `Bettbox --restart` | 重启应用 |
 | `Bettbox --exit` | 退出应用 |
 | `Bettbox --help` | 全局帮助 |
+| `Bettbox --ping` | 健康检查，回 `pong`（隐藏选项，脚本探活用） |
 
 ### `profiles`：订阅
 
@@ -73,7 +74,7 @@ Bettbox [<scope>] <option> [<value>...] [--json]
 
 | 命令 | 说明 |
 |---|---|
-| `Bettbox settings --list` | 列出可写字段与当前值 |
+| `Bettbox settings --list` | 列出可写字段与当前值（`--status` 同义） |
 | `Bettbox settings --get <field>` | 读取单个字段 |
 | `Bettbox settings --set <field> [value]` | 写入字段（`secret` 不带值 = 清除） |
 
@@ -123,7 +124,7 @@ $ echo $?
 | `core <action>` | `core --<action>` |
 | `set <field> <value>` | `settings --set <field> <value>` |
 | `apply` / `dns` | `profiles --reapply` / `--refresh-dns` |
-| `show` / `exit` / `restart` | `--show` / `--exit` / `--restart` |
+| `show` / `exit` / `restart` / `help` | `--show` / `--exit` / `--restart` / `--help` |
 | `ping` | `--ping`（内部健康检查） |
 
 ## 协议
