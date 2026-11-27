@@ -167,7 +167,7 @@ yay -S bettbox-compatible-bin   # 또는 paru -S bettbox-compatible-bin
 <br />
 
 - **OS**: Windows 10 이상
-- **필수 환경**: `Git`, `Visual Studio`, `Flutter 3.47.x`, `Golang`, `Inno Setup`, `Rust`
+- **필수 환경**: `Git`, `Visual Studio`, `Flutter 3.47.x` (Linux 데스크톱 빌드는 ≥3.50.1 필요), `Golang`, `Inno Setup`, `Rust`
 
 ```bash
 # 의존성 설치

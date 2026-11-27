@@ -228,13 +228,23 @@ jobs:
           channel: 'stable'
           cache: true
           cache-key: flutter-${{ matrix.platform }}-${{ matrix.arch }}-${{ hashFiles('**/pubspec.lock') }}
-          flutter-version-file: '.fvmrc'
+          # Linux 桌面版必须 >= 3.50.1: 3.49 之前的官方 arm64 桌面引擎没有链 libfontconfig,
+          # 中文/其它非 ASCII 字形渲染为空(flutter#90951, 修复 #180235); 3.50.1 是第一个带修复的 stable。
+          # 其它平台跟随 .fvmrc(现 3.47.9; 升到 3.50 会连带要求 AGP>=9.1.1/Gradle>=9.5, 另开一轮统一升)。
+          # 注意 flutter-action 同时给 version 与 version-file 会直接报错, 故两条输入互斥留空。
+          flutter-version: ${{ matrix.platform == 'linux' && '3.50.1' || '' }}
+          flutter-version-file: ${{ matrix.platform != 'linux' && '.fvmrc' || '' }}
 
       - name: Setup Flutter (ARM)
         if: ${{ contains(matrix.os, 'arm') }}
         shell: bash
         run: |
-          FLUTTER_VERSION="$(jq -er '.flutter | select(type == "string" and length > 0)' .fvmrc)"
+          if [ "${{ matrix.platform }}" = "linux" ]; then
+            # 仅 ubuntu-24.04-arm(linux arm64) 走这条; >=3.50.1 才有带 fontconfig 的 arm64 桌面引擎
+            FLUTTER_VERSION=3.50.1
+          else
+            FLUTTER_VERSION="$(jq -er '.flutter | select(type == "string" and length > 0)' .fvmrc)"
+          fi
           FLUTTER_DIR="${RUNNER_TEMP}/flutter"
           git clone --depth 1 --branch "${FLUTTER_VERSION}" https://github.com/flutter/flutter.git "${FLUTTER_DIR}"
           PUB_CACHE_DIR="${HOME}/.pub-cache"

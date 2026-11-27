@@ -167,7 +167,7 @@ yay -S bettbox-compatible-bin   # или paru -S bettbox-compatible-bin
 <br />
 
 - **ОС**: Windows 10 и выше
-- **Зависимости**: `Git`, `Visual Studio`, `Flutter 3.47.x`, `Golang`, `Inno Setup`, `Rust`
+- **Зависимости**: `Git`, `Visual Studio`, `Flutter 3.47.x` (для сборки Linux desktop требуется ≥3.50.1), `Golang`, `Inno Setup`, `Rust`
 
 ```bash
 # Установка зависимостей

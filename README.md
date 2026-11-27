@@ -163,7 +163,7 @@ yay -S bettbox-compatible-bin   # 或 paru -S bettbox-compatible-bin
 <br />
 
 - **系统要求**：Windows 10 及以上
-- **依赖环境**：`Git`、`Visual Studio`、`Flutter 3.47.x`、`Golang`、`Inno Setup`、`Rust`
+- **依赖环境**：`Git`、`Visual Studio`、`Flutter 3.47.x`（Linux 桌面构建需 ≥3.50.1）、`Golang`、`Inno Setup`、`Rust`
 
 ```bash
 # 获取依赖

@@ -167,7 +167,7 @@ yay -S bettbox-compatible-bin   # または paru -S bettbox-compatible-bin
 <br />
 
 - **OS**：Windows 10 以降
-- **必要環境**：`Git`、`Visual Studio`、`Flutter 3.47.x`、`Golang`、`Inno Setup`、`Rust`
+- **必要環境**：`Git`、`Visual Studio`、`Flutter 3.47.x`（Linux デスクトップ版のビルドは ≥3.50.1 が必要）、`Golang`、`Inno Setup`、`Rust`
 
 ```bash
 # 依存関係の取得

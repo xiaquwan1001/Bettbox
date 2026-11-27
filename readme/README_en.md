@@ -167,7 +167,7 @@ Enter your password when prompted the first time you enable TUN mode to allow cr
 <br />
 
 - **OS**: Windows 10 or later
-- **Prerequisites**: `Git`, `Visual Studio`, `Flutter 3.47.x`, `Golang`, `Inno Setup`, `Rust`
+- **Prerequisites**: `Git`, `Visual Studio`, `Flutter 3.47.x` (Linux desktop build needs ≥3.50.1), `Golang`, `Inno Setup`, `Rust`
 
 ```bash
 # Fetch dependencies

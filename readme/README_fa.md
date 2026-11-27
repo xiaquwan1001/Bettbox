@@ -167,7 +167,7 @@ yay -S bettbox-compatible-bin   # یا paru -S bettbox-compatible-bin
 <br />
 
 - **سیستم‌عامل**: Windows 10 و بالاتر
-- **پیش‌نیازها**: `Git`، `Visual Studio`، `Flutter 3.47.x`، `Golang`، `Inno Setup`، `Rust`
+- **پیش‌نیازها**: `Git`، `Visual Studio`، `Flutter 3.47.x` (ساخت نسخه لینوکس نیاز به ≥3.50.1 دارد)، `Golang`، `Inno Setup`، `Rust`
 
 ```bash
 # دریافت وابستگی‌ها
